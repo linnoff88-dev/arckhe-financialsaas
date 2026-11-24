@@ -1,4 +1,4 @@
-﻿# Financial Advisor SaaS
+# Financial Advisor SaaS
 
 ![Financial Advisor SaaS Banner](docs/banner.png)
 
@@ -62,7 +62,7 @@ src/
 
 1. Clone o repositÃ³rio:
 ```bash
-git clone https://github.com/inematds/FinancialSaaS.git
+git clone https://github.com/linnoff88-dev/FinancialSaaS.git
 cd FinancialSaaS
 ```
 
@@ -141,4 +141,4 @@ Desenvolvido com React + TypeScript + Vite
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe
