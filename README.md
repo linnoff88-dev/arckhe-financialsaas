@@ -1,58 +1,60 @@
+[![arckhe-financialsaas — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-financialsaas/)
+
 # Financial Advisor SaaS
 
 ![Financial Advisor SaaS Banner](docs/banner.png)
 
-Plataforma SaaS de consultoria financeira pessoal com inteligêÂªncia artificial integrada.
+Plataforma SaaS de consultoria financeira pessoal com inteligência artificial integrada.
 
 ## Sobre o Projeto
 
-O **Financial Advisor SaaS** êÂ© uma aplicaêÂ§êÂ£o web moderna que ajuda usuêÂ¡rios a gerenciar suas finanêÂ§as pessoais e investimentos. A plataforma oferece:
+O **Financial Advisor SaaS** é uma aplicação web moderna que ajuda usuários a gerenciar suas finanças pessoais e investimentos. A plataforma oferece:
 
-- **Dashboard Interativo** - VisêÂ£o geral do portfêÂ³lio, performance e metas financeiras
-- **GestêÂ£o de PortfêÂ³lio** - Acompanhamento de aêÂ§êÂµes e investimentos em tempo real
-- **Consultor de IA** - Chat com inteligêÂªncia artificial (Google Gemini) para dêÂºvidas financeiras
-- **NotêÂ­cias do Mercado** - Feed de notêÂ­cias financeiras via Finnhub API
-- **InteligêÂªncia de Empresas** - AnêÂ¡lise detalhada de empresas e aêÂ§êÂµes
-- **Metas Financeiras** - DefiniêÂ§êÂ£o e acompanhamento de objetivos financeiros
-- **Analytics** - GrêÂ¡ficos e anêÂ¡lises de performance do portfêÂ³lio
+- **Dashboard Interativo** - Visão geral do portfólio, performance e metas financeiras
+- **Gestão de Portfólio** - Acompanhamento de ações e investimentos em tempo real
+- **Consultor de IA** - Chat com inteligência artificial (Google Gemini) para dúvidas financeiras
+- **Notícias do Mercado** - Feed de notícias financeiras via Finnhub API
+- **Inteligência de Empresas** - Análise detalhada de empresas e ações
+- **Metas Financeiras** - Definição e acompanhamento de objetivos financeiros
+- **Analytics** - Gráficos e análises de performance do portfólio
 
 ## Tecnologias
 
 ### Frontend
 - **React 19** - Biblioteca UI
-- **TypeScript** - Tipagem estêÂ¡tica
+- **TypeScript** - Tipagem estática
 - **Vite** - Build tool e dev server
-- **Tailwind CSS** - EstilizaêÂ§êÂ£o
-- **React Router** - NavegaêÂ§êÂ£o SPA
-- **Chart.js** - GrêÂ¡ficos interativos
-- **Lucide React** - êÂcones
+- **Tailwind CSS** - Estilização
+- **React Router** - Navegação SPA
+- **Chart.js** - Gráficos interativos
+- **Lucide React** - Ícones
 
-### Backend & ServiêÂ§os
-- **Supabase** - AutenticaêÂ§êÂ£o e banco de dados PostgreSQL
+### Backend & Serviços
+- **Supabase** - Autenticação e banco de dados PostgreSQL
 - **Google Gemini AI** - Consultor financeiro com IA
-- **Finnhub API** - Dados de mercado e cotaêÂ§êÂµes em tempo real
+- **Finnhub API** - Dados de mercado e cotações em tempo real
 
 ## Estrutura do Projeto
 
 ```
 src/
-ê¢âÅê¢ââ¬ê¢ââ¬ components/
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ ai/                 # Chat com IA
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ auth/               # AutenticaêÂ§êÂ£o
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ dashboard/          # Cards do dashboard
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ layout/             # Sidebar e navegaêÂ§êÂ£o
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ portfolio/          # GestêÂ£o de portfêÂ³lio
-ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ ui/                 # Componentes reutilizêÂ¡veis
-ê¢âÅê¢ââ¬ê¢ââ¬ contexts/               # Context API (Auth)
-ê¢âÅê¢ââ¬ê¢ââ¬ layouts/                # Layouts de pêÂ¡gina
-ê¢âÅê¢ââ¬ê¢ââ¬ pages/                  # PêÂ¡ginas da aplicaêÂ§êÂ£o
-ê¢âÅê¢ââ¬ê¢ââ¬ services/               # IntegraêÂ§êÂµes com APIs
-ê¢ââê¢ââ¬ê¢ââ¬ lib/                    # ConfiguraêÂ§êÂµes (Supabase)
+├── components/
+│   ├── ai/                 # Chat com IA
+│   ├── auth/               # Autenticação
+│   ├── dashboard/          # Cards do dashboard
+│   ├── layout/             # Sidebar e navegação
+│   ├── portfolio/          # Gestão de portfólio
+│   └── ui/                 # Componentes reutilizáveis
+├── contexts/               # Context API (Auth)
+├── layouts/                # Layouts de página
+├── pages/                  # Páginas da aplicação
+├── services/               # Integrações com APIs
+└── lib/                    # Configurações (Supabase)
 ```
 
-## InstalaêÂ§êÂ£o
+## Instalação
 
-### PrêÂ©-requisitos
+### Pré-requisitos
 - Node.js 18+
 - Conta no Supabase
 - API Key do Finnhub
@@ -60,18 +62,18 @@ src/
 
 ### Setup
 
-1. Clone o repositêÂ³rio:
+1. Clone o repositório:
 ```bash
 git clone https://github.com/linnoff88-dev/FinancialSaaS.git
 cd FinancialSaaS
 ```
 
-2. Instale as dependêÂªncias:
+2. Instale as dependências:
 ```bash
 npm install
 ```
 
-3. Configure as variêÂ¡veis de ambiente:
+3. Configure as variáveis de ambiente:
 ```bash
 cp .env.example .env
 ```
@@ -93,52 +95,48 @@ VITE_GEMINI_API_KEY=sua_chave_gemini
 npm run dev
 ```
 
-## Scripts DisponêÂ­veis
+## Scripts Disponíveis
 
-| Comando | DescriêÂ§êÂ£o |
+| Comando | Descrição |
 |---------|-----------|
 | `npm run dev` | Inicia o servidor de desenvolvimento |
-| `npm run build` | Gera build de produêÂ§êÂ£o |
-| `npm run preview` | Preview do build de produêÂ§êÂ£o |
+| `npm run build` | Gera build de produção |
+| `npm run preview` | Preview do build de produção |
 | `npm run lint` | Executa o ESLint |
 
 ## Funcionalidades Principais
 
 ### Dashboard
-VisêÂ£o consolidada com cards de:
-- Valor total do portfêÂ³lio
-- Performance diêÂ¡ria/mensal
-- AlocaêÂ§êÂ£o de ativos
+Visão consolidada com cards de:
+- Valor total do portfólio
+- Performance diária/mensal
+- Alocação de ativos
 - Metas financeiras
-- êÅ¡ltimas transaêÂ§êÂµes
+- Últimas transações
 - Pulso do mercado
 
-### PortfêÂ³lio
-- Adicionar/remover aêÂ§êÂµes
+### Portfólio
+- Adicionar/remover ações
 - Visualizar holdings
-- CotaêÂ§êÂµes em tempo real
-- HistêÂ³rico de transaêÂ§êÂµes
+- Cotações em tempo real
+- Histórico de transações
 
 ### Consultor IA
 Chat integrado com Google Gemini para:
-- Tirar dêÂºvidas sobre investimentos
-- AnêÂ¡lise de portfêÂ³lio
-- RecomendaêÂ§êÂµes personalizadas
-- EducaêÂ§êÂ£o financeira
+- Tirar dúvidas sobre investimentos
+- Análise de portfólio
+- Recomendações personalizadas
+- Educação financeira
 
-### NotêÂ­cias
-Feed de notêÂ­cias financeiras filtradas por:
+### Notícias
+Feed de notícias financeiras filtradas por:
 - Mercado geral
-- AêÂ§êÂµes especêÂ­ficas do portfêÂ³lio
+- Ações específicas do portfólio
 
-## LicenêÂ§a
+## Licença
 
-Este projeto êÂ© privado e de uso restrito.
+Este projeto é privado e de uso restrito.
 
 ---
 
 Desenvolvido com React + TypeScript + Vite
-
----
-
-Projeto adaptado da comunidade ARCKHê TDS - ARCKHÉe
